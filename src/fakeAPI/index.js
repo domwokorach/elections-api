@@ -24,17 +24,17 @@ const defaultData = {
   results: [
     {
       'party': 'Hippo Party',
-      'candidateId': 1,
+      'candidateId': "Baldrick",
       'votes': '1056'
     },
     {
       'party': 'Giraffe Party',
-      'candidateId': 2,
+      'candidateId': "Lord Buckethead",
       'votes': '6900'
     },
     {
       'party': 'Tiger Party',
-      'candidateId': 3,
+      'candidateId': "Count Binface",
       'votes': '9900'
     }
   ]
