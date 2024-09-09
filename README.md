@@ -5,9 +5,9 @@ npm install
 
 2: (Optional) bundle the code
 
-3:npm run build
+3: npm run build
 
-4:Start the application
+4: Start the application
 npm start
 
 Review for my assessment as long as the following are true:
