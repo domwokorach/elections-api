@@ -1,0 +1,39 @@
+.Party-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+  list-style: none;
+}
+
+ul.Party-links {
+  padding-left: 0;
+}
+
+li.Party-link {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+li.Party-link:hover {
+  background-color:#bb1919;
+  transform: scale(1.1);
+
+}
+
+.Party-links li {
+  border: 3px solid #bb1919;
+  padding: 1rem;
+}
+
+.Party-links a {
+  text-decoration: none;
+  color:#000;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.Party-links a:hover {
+  background-color: #bb1919;
+  color: #fff;
+}
+

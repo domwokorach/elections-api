@@ -1,0 +1,25 @@
+.Scorecard {
+  background-color: #eeeeee;
+}
+
+.Scorecard-table {
+  width: 100%;
+}
+
+.Scorecard-table th,
+.Scorecard-table td {
+  padding: 0.5rem;
+}
+
+.Scorecard-table thead {
+  background-color: #bb1919;
+  color: white;
+}
+
+.Scorecard-table tbody {
+  background-color: white;
+}
+
+tr:nth-of-type(3n + 0) {
+  background-color: #ffff00;
+}
