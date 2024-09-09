@@ -22,10 +22,6 @@ function Scoreboard() {
     }
   }
 
-  function refreshPage(){
-    window.location.reload();
-  }
-
   useEffect(() => {
     getData();
   }, []);
