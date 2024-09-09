@@ -57,7 +57,7 @@ const fetchResultData = () => {
       }, []);
 
       resolve({ ...metadata, results: apiResultData});
-    }, 500);
+    }, 2000);
   }
 )};
 

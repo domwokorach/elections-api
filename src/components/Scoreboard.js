@@ -33,7 +33,7 @@ function Scoreboard() {
       </header>
       <main>
         {
-          loading ? <h2>Loading</h2> :
+          loading ? <h2 className='spinner'></h2> :
           error ? <h1>Error</h1> :
               <>
                 <h1>Results</h1>
