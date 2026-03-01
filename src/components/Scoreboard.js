@@ -33,12 +33,22 @@ function Scoreboard() {
       </header>
       <main>
         {
-          loading ? <h2 className='spinner'></h2> :
+          loading ? (
+            <h2 className='spinner'>
+              <span className="visually-hidden">Loading results</span>
+            </h2>
+          ) :
           error ? <h1>Error</h1> :
               <>
                 <h1>Results</h1>
                 <Scorecard results={results}/>
-                <a className="Scoreboard-refresh" onClick={getData}>Refresh</a>
+                <button
+                  type="button"
+                  className="Scoreboard-refresh"
+                  onClick={getData}
+                >
+                  Refresh
+                </button>
                 <h1>Learn more about the parties...</h1>
                 <PartyLinks/>
               </>
